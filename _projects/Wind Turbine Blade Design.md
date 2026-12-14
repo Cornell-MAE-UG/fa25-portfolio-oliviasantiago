@@ -20,43 +20,55 @@ I contributed to the aerodynamic design and structural analysis of the turbine, 
 ### Figures
 
 <figure style="width: 100%; margin: 40px auto; text-align: center;">
+    <img src="{{ 'assets/images/blade_CAD.png' | relative_url }}"
+         style="display: block; width: 100%; max-width: 1100px; height: auto; margin: 0 auto;">
+    <figcaption>Figure 1: Final Blade Design Rendered CAD Model</figcaption>
+</figure>
+
+<figure style="width: 100%; margin: 40px auto; text-align: center;">
     <img src="{{ 'assets/images/airfoil_fbd.png' | relative_url }}"
          style="display: block; width: 100%; max-width: 1100px; height: auto; margin: 0 auto;">
-    <figcaption>Figure 1: Airfoil Free Body Diagram</figcaption>
+    <figcaption>Figure 2: Airfoil Free Body Diagram</figcaption>
 </figure>
 
 <figure style="width: 100%; margin: 40px auto; text-align: center;">
     <img src="{{ 'assets/images/pitch_chord_distr.png' | relative_url }}"
          style="display: block; width: 100%; max-width: 1100px; height: auto; margin: 0 auto;">
-    <figcaption>Figure 2: Blade Pitch and Chord Distribution</figcaption>
+    <figcaption>Figure 3: Blade Pitch and Chord Distribution</figcaption>
 </figure>
 
 <figure style="width: 100%; margin: 40px auto; text-align: center;">
     <img src="{{ 'assets/images/stress_curves.png' | relative_url }}"
          style="display: block; width: 100%; max-width: 1100px; height: auto; margin: 0 auto;">
-    <figcaption>Figure 3: Structural Stress Curves</figcaption>
+    <figcaption>Figure 4: Structural Stress Curves</figcaption>
 </figure>
 
 <figure style="width: 100%; margin: 40px auto; text-align: center;">
     <img src="{{ 'assets/images/torque_curve.png' | relative_url }}"
          style="display: block; width: 100%; max-width: 1100px; height: auto; margin: 0 auto;">
-    <figcaption>Figure 4: Turbine Torque Curves</figcaption>
+    <figcaption>Figure 5: Turbine Torque Curves</figcaption>
 </figure>
 
 <figure style="width: 100%; margin: 40px auto; text-align: center;">
     <img src="{{ 'assets/images/power_curves.png' | relative_url }}"
          style="display: block; width: 100%; max-width: 1100px; height: auto; margin: 0 auto;">
-    <figcaption>Figure 5: Experimental Power Curves</figcaption>
+    <figcaption>Figure 6: Experimental Power Curves</figcaption>
 </figure>
 
 <figure style="width: 100%; margin: 40px auto; text-align: center;">
     <img src="{{ 'assets/images/power_curves_comparison.png' | relative_url }}"
          style="display: block; width: 100%; max-width: 1100px; height: auto; margin: 0 auto;">
-    <figcaption>Figure 6: Theoretical and Experimental Power Curves</figcaption>
+    <figcaption>Figure 7: Theoretical and Experimental Power Curves</figcaption>
 </figure>
 
 <figure style="width: 100%; margin: 40px auto; text-align: center;">
     <img src="{{ 'assets/images/tsr_rpm.png' | relative_url }}"
          style="display: block; width: 100%; max-width: 1100px; height: auto; margin: 0 auto;">
-    <figcaption>Figure 7: Tip Speed Ratio vs. Rotational Speed</figcaption>
+    <figcaption>Figure 8: Tip Speed Ratio vs. Rotational Speed</figcaption>
+</figure>
+
+<figure style="width: 100%; margin: 40px auto; text-align: center;">
+    <img src="{{ 'assets/images/blade_testing.jpg' | relative_url }}"
+         style="display: block; width: 100%; max-width: 1100px; height: auto; margin: 0 auto;">
+    <figcaption>Figure 9: Wind Tunnel Testing of Blade</figcaption>
 </figure>
