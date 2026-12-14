@@ -18,10 +18,38 @@ The completed turbine was tested in a wind tunnel at freestream velocities of 4.
 I contributed to the aerodynamic design and structural analysis of the turbine, including proposing airfoil candidates and providing MATLAB tools to calculate blade structural loading using Blade Element Theory. I also aided in the development of the airfoil cross-sectional FBD used to resolve aerodynamic forces into their respective components for structural analysis. During experimental testing, I helped manage the LabVIEW data acquisition system to ensure reliable operation and sufficient data collection throughout the wind tunnel tests. Additionally, I led the team's design review presentation, communicating our design decisions, analytical approach, and predicted performance against experimental results.
 
 ## Figures
-![Figure 1: Airfoil FBD]({{ "assets/images/airfoil_fbd.png" | relative_url}}){: .project-image}  
-![Figure 2: Pitch and Chord Distribution]({{ "assets/images/pitch_chord_distr.png" | relative_url}}){: .project-image}  
-![Figure 3: Stress Curves]({{ "assets/images/stress_curves.png" | relative_url}}){: .project-image}  
-![Figure 4: Torque Curves]({{ "assets/images/torque_curves.png" | relative_url}}){: .project-image}  
-![Figure 5: Power Curves (experimental)]({{ "assets/images/power_curves.png" | relative_url}}){: .project-image}  
-![Figure 6: Power Curves (experimental and theoretical)]({{ "assets/images/power_curves_comparison.png" | relative_url}}){: .project-image}  
-![Figure 7: TSR vs. RPM]({{ "assets/images/tsr_rpm.png" | relative_url}}){: .project-image}  
+
+<figure>
+  <img src="{{ 'assets/images/airfoil_fbd.png' | relative_url }}" class="project-image" style="width: 85%;">
+  <figcaption>Figure 1: Airfoil Free Body Diagram</figcaption>
+</figure>
+
+<figure>
+  <img src="{{ 'assets/images/pitch_chord_distr.png' | relative_url }}" class="project-image" style="width: 85%;">
+  <figcaption>Figure 2: Blade Pitch and Chord Distribution</figcaption>
+</figure>
+
+<figure>
+  <img src="{{ 'assets/images/stress_curves.png' | relative_url }}" class="project-image" style="width: 85%;">
+  <figcaption>Figure 3: Structural Stress Curves</figcaption>
+</figure>
+
+<figure>
+  <img src="{{ 'assets/images/torque_curves.png' | relative_url }}" class="project-image" style="width: 85%;">
+  <figcaption>Figure 4: Turbine Torque Curves</figcaption>
+</figure>
+
+<figure>
+  <img src="{{ 'assets/images/power_curves.png' | relative_url }}" class="project-image" style="width: 85%;">
+  <figcaption>Figure 5: Experimental Power Curves</figcaption>
+</figure>
+
+<figure>
+  <img src="{{ 'assets/images/power_curves_comparison.png' | relative_url }}" class="project-image" style="width: 85%;">
+  <figcaption>Figure 6: Theoretical and Experimental Power Curves</figcaption>
+</figure>
+
+<figure>
+  <img src="{{ 'assets/images/tsr_rpm.png' | relative_url }}" class="project-image" style="width: 85%;">
+  <figcaption>Figure 7: Tip Speed Ratio vs. Rotational Speed</figcaption>
+</figure>
