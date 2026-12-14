@@ -35,8 +35,8 @@ I contributed to the aerodynamic design and structural analysis of the turbine, 
 </figure>
 
 <figure>
-  <img src="{{ 'assets/images/torque_curves.png' | relative_url }}" class="project-image" style="width: 85%;">
-  <figcaption>Figure 4: Turbine Torque Curves</figcaption>
+  <img src="{{ 'assets/images/torque_curve.png' | relative_url }}" class="project-image" style="width: 85%;">
+  <figcaption>Figure 4: Turbine Torque Curve</figcaption>
 </figure>
 
 <figure>
